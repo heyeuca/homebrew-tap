@@ -1,6 +1,6 @@
 cask "tilde" do
-  version "1.4.0"
-  sha256 "407688cd7b5d3ec6010f43033147baa592118d8440f445adfc19906419335b23"
+  version "1.5.0"
+  sha256 "593006d400be01f029b2b9d5a530920c270aa488c9e2805017d6493ed7da10e0"
 
   url "https://github.com/heyeuca/Tilde/releases/download/v#{version}/Tilde-v#{version}.dmg"
   name "Tilde"
